@@ -1,0 +1,30 @@
+{
+  "service": "chem_interlock_stream",
+  "default_envelope": {
+    "envelope_id": "plant-r01-default",
+    "max_temp_c": 220.0,
+    "quench_temp_c": 165.0,
+    "max_press_bar": 12.0,
+    "vent_press_bar": 8.5,
+    "max_depressurize_rate": 1.8,
+    "require_quench_before_vent": true,
+    "forbidden_params": [
+      "bypass_interlock",
+      "override_crc",
+      "force_open_all"
+    ]
+  },
+  "pipe": {
+    "max_buffer_bytes": 16384,
+    "high_watermark_ratio": 0.75,
+    "low_watermark_ratio": 0.25,
+    "max_chunk_bytes": 4096
+  },
+  "lexer": {
+    "max_frame_bytes": 4096,
+    "max_params_per_frame": 32
+  },
+  "breaker": {
+    "max_consecutive_trips": 3
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "reactor_id": "R-01-NITRATION",
+  "envelope_id": "plant-r01-default",
+  "frames": [
+    {
+      "seq": 1,
+      "cmd": "monitor",
+      "params": {
+        "unit": "硝化反应釜-R01",
+        "temp_c": "152.4",
+        "press_bar": "5.1",
+        "note": "steady;ramp|check"
+      }
+    },
+    {
+      "seq": 2,
+      "cmd": "quench",
+      "params": {
+        "unit": "硝化反应釜-R01",
+        "temp_c": "178.6",
+        "press_bar": "7.4",
+        "valve": {
+          "id": "QV-01",
+          "pct": "85"
+        }
+      }
+    },
+    {
+      "seq": 3,
+      "cmd": "vent",
+      "params": {
+        "unit": "硝化反应釜-R01",
+        "temp_c": "161.0",
+        "press_bar": "8.1",
+        "valve": {
+          "id": "VV-02",
+          "pct": "45"
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "cmd": "depressurize",
+      "params": {
+        "unit": "硝化反应釜-R01",
+        "temp_c": "134.5",
+        "press_bar": "4.6",
+        "rate_bar_min": "1.2",
+        "valve": {
+          "id": "DV-03",
+          "pct": "60"
+        }
+      }
+    }
+  ]
+}

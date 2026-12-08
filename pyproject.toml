@@ -1,0 +1,18 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chem-interlock-stream"
+version = "0.1.0"
+description = "Incremental action-frame parser and safety circuit breaker for chemical reactor interlock emergency streams."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+chem-interlock-stream = "chem_interlock_stream.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
